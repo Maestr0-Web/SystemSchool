@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بيئة الاستضافة والبنية التحتية</title>
+    <link rel="stylesheet" href="../../assets/styles/main.css" />
+  </head>
+  <body>
+    <header class="hero hero--sub">
+      <div class="hero__content">
+        <p class="hero__badge">استضافة موثوقة</p>
+        <h1>تجهيز البنية التحتية للمدرسة</h1>
+        <p class="hero__subtitle">
+          تأكد من توافر المتطلبات التقنية اللازمة لتشغيل منصة المدرسة بكفاءة، ثم تابع
+          إلى لوحة الإدارة لبدء إضافة حسابات المستخدمين.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--ghost" href="../../index.html">العودة إلى الواجهة التعريفية</a>
+          <a class="button button--primary" href="../admin/index.html">المتابعة إلى لوحة الإدارة</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="info-card">
+        <h2>متطلبات الخادم</h2>
+        <ul id="hosting-features" class="tag-list" aria-label="مواصفات الاستضافة"></ul>
+      </section>
+      <section class="info-card">
+        <h2>التهيئة الأساسية</h2>
+        <ol class="step-list">
+          <li>تثبيت Node.js الإصدار LTS وضبط بيئة تشغيل PostgreSQL.</li>
+          <li>إعداد متغيرات البيئة (المنافذ، بيانات الاتصال بقاعدة البيانات، مفاتيح JWT).</li>
+          <li>تنفيذ أوامر التهيئة الأولية للتأكد من إنشاء الجداول والمستخدمين الافتراضيين.</li>
+          <li>مراجعة سياسات النسخ الاحتياطي وخطط استعادة البيانات.</li>
+        </ol>
+      </section>
+      <section class="info-card">
+        <h2>الأمان والموثوقية</h2>
+        <p>
+          يوصى باستخدام اتصال مشفر (HTTPS)، وتفعيل جدران حماية الخادم، ومراقبة الأداء
+          باستخدام سجلات مركزية وتنبيهات فورية لأي نشاط غير معتاد.
+        </p>
+      </section>
+      <section class="next-steps">
+        <h2>بعد تجهيز الاستضافة</h2>
+        <p>
+          فور تأكدك من جاهزية البنية التحتية، انتقل إلى لوحة الإدارة لبدء إنشاء حسابات
+          الطلاب وأولياء الأمور والمعلمين والإدارة ومنحهم الصلاحيات المناسبة.
+        </p>
+        <a class="button button--primary" href="../admin/index.html">الدخول إلى لوحة الإدارة</a>
+      </section>
+    </main>
+    <footer>
+      <small>© <span id="current-year"></span> منصة المدرسة. جميع الحقوق محفوظة.</small>
+    </footer>
+    <script src="../../assets/scripts/main.js" type="module"></script>
+  </body>
+</html>
